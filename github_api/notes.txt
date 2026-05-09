@@ -1,0 +1,25 @@
+1. virtual environment
+don't use same environment for two different use cases so we create virtual environment
+Virtual environment to create virtual environment
+
+- Create : python -m venv github_api
+- Activate : source github_api/scripts/activate
+
+2. Libraries
+3. How to install Libraries 
+
+-> create a text file requirements.txt and mention package name like requests then
+-> run in terminal from github_api location 
+pip install -r requirements.txt
+
+it will install all the packages which are mentioned in the requirements file 
+to check what are the packages installed 
+pip list 
+
+4. How to store secrete values and prevent pushing it to git
+
+
+1. Fetch logs from cloud watch and store them to a file
+2. Deploy python script to AWS lamdba to start as well stop instances
+
+
